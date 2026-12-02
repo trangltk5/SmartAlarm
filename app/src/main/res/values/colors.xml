@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF6B35</color>
+
+    <color name="bg_screen">#F4F6FB</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="text_primary">#202333</color>
+    <color name="text_secondary">#777D91</color>
+
+    <color name="ring_bg">#14182B</color>
+    <color name="ring_text_secondary">#B9BED0</color>
+    <color name="ring_button">#303956</color>
+
+    <color name="day_off">#E6E9F2</color>
+</resources>
